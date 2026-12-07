@@ -1,0 +1,194 @@
+.accueil-page,
+.accueil-page.is-dark {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: transparent !important;
+  color: #ffffff;
+}
+
+.accueil-bg-photo {
+  position: fixed;
+  inset: 0;
+  background-image: var(--accueil-bg-image, url('/images/campus-graduation.jpg'));
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  z-index: 0;
+}
+
+.accueil-overlay {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(6, 56, 104, 0.78) 0%,
+    rgba(8, 125, 184, 0.72) 55%,
+    rgba(6, 48, 88, 0.85) 100%
+  );
+  z-index: 1;
+}
+
+.accueil-page.is-dark .accueil-overlay {
+  background: linear-gradient(
+    180deg,
+    rgba(7, 19, 36, 0.86) 0%,
+    rgba(11, 34, 62, 0.82) 55%,
+    rgba(5, 14, 28, 0.92) 100%
+  );
+}
+
+.accueil-header {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.25rem clamp(1.25rem, 4vw, 3rem);
+  background: transparent !important;
+}
+
+.accueil-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.accueil-logo-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #ffffff;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+}
+
+.accueil-logo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.accueil-title-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.accueil-app-name {
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: #ffffff;
+  line-height: 1.15;
+}
+
+.accueil-app-name span {
+  color: #fbbf24;
+}
+
+.accueil-sub {
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.accueil-theme-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  backdrop-filter: blur(8px);
+}
+
+.accueil-theme-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.42rem 0.85rem;
+  border-radius: 999px;
+  border: 0;
+  background: transparent;
+  color: #ffffff;
+  font-size: 0.82rem;
+  font-weight: 600;
+  box-shadow: none;
+}
+
+.accueil-theme-btn:hover {
+  background: rgba(255, 255, 255, 0.14);
+  box-shadow: none;
+}
+
+.accueil-theme-btn.active {
+  background: #ffffff;
+  color: #087db8;
+}
+
+.accueil-main {
+  position: relative;
+  z-index: 2;
+  flex: 1;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem clamp(1.25rem, 4vw, 3rem) 4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: transparent !important;
+  box-shadow: none !important;
+  border: 0 !important;
+}
+
+.accueil-kicker {
+  margin: 0 0 0.75rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.accueil-headline {
+  margin: 0;
+  font-size: clamp(1.9rem, 4vw, 3.1rem);
+  font-weight: 800;
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+  color: #ffffff;
+  max-width: 24ch;
+}
+
+.accueil-cta-wrap {
+  margin-top: 2rem;
+}
+
+.accueil-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.82rem 1.45rem;
+  border-radius: 12px;
+  background: #f5b82e;
+  color: #0f172a;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: none;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.accueil-cta-btn:hover {
+  background: #eab308;
+  transform: translateY(-2px);
+}
